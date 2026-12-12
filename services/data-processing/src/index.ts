@@ -1,0 +1,1 @@
+console.log('Data Processing Service starting...');

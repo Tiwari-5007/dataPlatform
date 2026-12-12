@@ -1,0 +1,42 @@
+{
+  "name": "dataplatform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event-driven data processing platform",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/dataPlatform.git"
+  },
+  "author": "YOUR_USERNAME",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/dataPlatform/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/dataPlatform#readme",
+  "workspaces": [
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build:contracts": "npm run build --workspace=@data-platform/shared-contracts",
+    "build:processing": "npm run build --workspace=@data-platform/data-processing",
+    "build:ingestion": "npm run build --workspace=@data-platform/data-ingestion",
+    "build": "npm run build:contracts && npm run build:processing && npm run build:ingestion",
+    "test": "vitest run --passWithNoTests",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  }
+}

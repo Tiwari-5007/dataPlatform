@@ -1,0 +1,22 @@
+
+{
+  "name": "@data-platform/data-processing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XML file processing and RabbitMQ publishing service",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@data-platform/shared-contracts": "1.0.0"
+  }
+}
