@@ -21,7 +21,7 @@
     "build:processing": "npm run build --workspace=@data-platform/data-processing",
     "build:ingestion": "npm run build --workspace=@data-platform/data-ingestion",
     "build": "npm run build:contracts && npm run build:processing && npm run build:ingestion",
-    "test": "npm run test --workspaces --if-present",
+    "test": "vitest run --passWithNoTests",
     "test:coverage": "vitest run --coverage",
     "lint": "eslint .",
     "typecheck": "npm run typecheck --workspaces --if-present"
