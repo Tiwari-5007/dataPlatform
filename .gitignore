@@ -18,12 +18,6 @@ coverage/
 logs/
 *.log
 
-# Runtime data
-storage/uploads/
-storage/processing/
-storage/processed/
-storage/failed/
-
 # IDE and editor
 .vscode/
 .idea/
@@ -31,3 +25,22 @@ storage/failed/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Uploaded and processed data
+storage/uploads/*
+storage/processing/*
+storage/processed/*
+storage/failed/*
+
+# Keep directory placeholders
+!storage/uploads/.gitkeep
+!storage/processing/.gitkeep
+!storage/processed/.gitkeep
+!storage/failed/.gitkeep

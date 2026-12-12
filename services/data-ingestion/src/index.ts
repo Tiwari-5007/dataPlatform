@@ -1,0 +1,1 @@
+console.log('Data Ingestion Service starting...');
