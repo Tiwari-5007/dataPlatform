@@ -1,0 +1,33 @@
+/helper.txt
+
+# Dependencies
+node_modules/
+.npm/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+storage/uploads/
+storage/processing/
+storage/processed/
+storage/failed/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
