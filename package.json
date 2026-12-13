@@ -5,13 +5,13 @@
   "description": "Event-driven data processing platform",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/dataPlatform.git"
+    "url": "https://github.com/Tiwari-5007/dataPlatform.git"
   },
-  "author": "YOUR_USERNAME",
+  "author": "Tiwari-5007",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/dataPlatform/issues"
+    "url": "https://github.com/Tiwari-5007/dataPlatform/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/dataPlatform#readme",
+  "homepage": "https://github.com/Tiwari-5007/dataPlatform#readme",
   "workspaces": [
     "services/*",
     "packages/*"
@@ -24,7 +24,8 @@
     "test": "vitest run --passWithNoTests",
     "test:coverage": "vitest run --coverage",
     "lint": "eslint .",
-    "typecheck": "npm run typecheck --workspaces --if-present"
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "typecheck:tests": "npm run typecheck:tests --workspaces --if-present"
   },
   "engines": {
     "node": ">=22.0.0"

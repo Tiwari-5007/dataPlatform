@@ -52,6 +52,9 @@ jobs:
       - name: Run TypeScript checks
         run: npm run typecheck
 
+      - name: Type-check tests
+        run: npm run typecheck:tests
+
       - name: Build all workspaces
         run: npm run build
 
