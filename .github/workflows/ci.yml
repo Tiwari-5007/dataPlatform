@@ -49,6 +49,9 @@ jobs:
       - name: Run ESLint
         run: npm run lint
 
+      - name: Build shared contracts
+        run: npm run build:contracts
+
       - name: Run TypeScript checks
         run: npm run typecheck
 
