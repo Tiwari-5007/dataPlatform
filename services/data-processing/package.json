@@ -9,7 +9,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "tsx watch src/index.ts",
+    "dev": "tsx watch --env-file=./.env src/index.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "eslint src",
@@ -18,9 +18,14 @@
   },
   "dependencies": {
     "@data-platform/shared-contracts": "1.0.0",
-    "chokidar": "^6.0.1"
+    "amqplib": "^2.4.4",
+    "chokidar": "^6.0.1",
+    "fast-xml-parser": "^5.12.1",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12"
+    "@types/amqplib": "^0.10.8",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1"
   }
 }
