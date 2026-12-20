@@ -4,7 +4,7 @@ import { mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
-import { UploadDirectoryWatcher } from '../../src/watcher/upload-directory-watcher.js';
+import { UploadDirectoryWatcher } from '../src/upload-directory-watcher.js';
 
 describe('UploadDirectoryWatcher', () => {
   let temporaryDirectory: string | undefined;
